@@ -1,7 +1,10 @@
-<html>
+<html lang="en">
 
 <head>
+  <meta charset="utf-8">
   <title>Essential JS2 for Javascript - Mind Map Maker</title>
+  <meta name="description" content="Organize ideas into branching topics for brainstorming and planning in this JavaScript mind map demo built with the Syncfusion Diagram component.">
+  <link rel="canonical" href="https://showcase.syncfusion.com/mind-map-maker/javascript/">
   <script src="https://cdn.syncfusion.com/ej2/syncfusion-helper.js" type ="text/javascript"></script>
         <script src="https://cdn.syncfusion.com/ej2/20.4.38/dist/ej2.min.js" type="text/javascript"></script>
     <link href="https://cdn.syncfusion.com/ej2/20.4.38/fluent.css" rel="stylesheet">
@@ -37,10 +40,23 @@
         #js-licensing {
             display: none;
         }
+
+        #mind-map-maker-title {
+            color: #ffffff;
+            font-size: 14px;
+            left: 50%;
+            line-height: 22px;
+            margin: 5px 0 0;
+            position: absolute;
+            text-align: center;
+            transform: translateX(-50%);
+            z-index: 12;
+        }
     </style>
 
     <div class='diagrambuilder-container' style="display: block;">
         <div class='header navbar'>
+            <h1 id="mind-map-maker-title">JavaScript Mind Map Maker</h1>
             <div class="db-header-container">
                 <div class="db-diagram-name-container">
                     <span id='diagramName'
